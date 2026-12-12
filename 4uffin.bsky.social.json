@@ -2,7 +2,8 @@
   "@context": [
     "https://www.w3.org/ns/did/v1",
     "https://w3id.org/security/multikey/v1",
-    "https://w3id.org/security/suites/secp256k1-2019/v1"
+    "https://w3id.org/security/suites/secp256k1-2019/v1",
+    "https://w3id.org/security/suites/ecdsa-2019/v1"
   ],
   "id": "did:plc:h4s4kqqg2d2f7m4337244vyj",
   "alsoKnownAs": [
@@ -14,6 +15,12 @@
       "type": "Multikey",
       "controller": "did:plc:h4s4kqqg2d2f7m4337244vyj",
       "publicKeyMultibase": "zQ3shpuV7ZXRfKsxuykxgyMrLsUUS14iwvd7SgU23FsaYUhAa"
+    },
+    {
+      "id": "did:plc:h4s4kqqg2d2f7m4337244vyj#atproto_kem",
+      "type": "Multikey",
+      "controller": "did:plc:h4s4kqqg2d2f7m4337244vyj",
+      "publicKeyMultibase": "zDnaeidcoEJYg9NrRd9XWUPdjFM9ZbBicUM6WBbbujWVmQ685"
     }
   ],
   "service": [

@@ -1,7 +1,8 @@
 {
   "did": "did:plc:h4s4kqqg2d2f7m4337244vyj",
   "verificationMethods": {
-    "atproto": "did:key:zQ3shpuV7ZXRfKsxuykxgyMrLsUUS14iwvd7SgU23FsaYUhAa"
+    "atproto": "did:key:zQ3shpuV7ZXRfKsxuykxgyMrLsUUS14iwvd7SgU23FsaYUhAa",
+    "atproto_kem": "did:key:zDnaeidcoEJYg9NrRd9XWUPdjFM9ZbBicUM6WBbbujWVmQ685"
   },
   "rotationKeys": [
     "did:key:zQ3shhCGUqDKjStzuDxPkTxN6ujddP4RkEKJJouJGRRkaLGbg",
